@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Погода</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <form id="weather-form" class="weather-form" novalidate>
+      <div class="input-group">
+        <label for="latitude">Широта</label>
+        <input type="text" id="latitude" placeholder="Например: 56.83" required>
+      </div>
+      <div class="input-group">
+        <label for="longitude">Долгота</label>
+        <input type="text" id="longitude" placeholder="Например: 60.60" required>
+      </div>
+      <button type="submit" class="submit-btn">Показать погоду</button>
+      <p id="error-message" class="error-message" hidden></p>
+    </form>
+
+    <section id="weather-result" class="weather-result" hidden>
+      <div id="weather-icon" class="weather-icon"></div>
+      <div id="temperature" class="temperature"></div>
+      <p id="weather-desc" class="weather-desc"></p>
+      <div class="weather-details">
+        <span id="wind-speed"></span>
+        <span id="local-time"></span>
+      </div>
+      <iframe id="weather-map" class="weather-map" title="Карта местоположения"></iframe>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
